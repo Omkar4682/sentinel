@@ -32,6 +32,7 @@
 
 Rules live in `src/detector.py` in the `RULES` list.
 
+
 | Event type | Threshold | Window | Severity | Alert type |
 |---|---|---|---|---|
 | `authentication_failure` | 3 failures | 5 min | high | `repeated_authentication_failure` |
